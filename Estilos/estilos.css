@@ -1,0 +1,271 @@
+
+*{
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+body{ 
+    background: #bdc3c7; 
+    background: -webkit-linear-gradient(to right, #2c3e50, #bdc3c7); 
+    background: linear-gradient(to right, #2c3e50, #bdc3c7); 
+    font-family: 'Times New Roman', Times, serif; 
+    display: grid; 
+    grid-template-rows: 1fr auto; 
+    min-height: 100vh;
+    margin: 0;
+    padding: 0 1rem; 
+}
+
+
+
+
+nav{
+    text-align: center;
+    padding: 1rem 0;
+}
+
+nav a{
+    color: #EEE5DA;
+    text-decoration: none;
+    margin-inline: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover{
+    color: blueviolet;
+}
+
+
+.main-container { 
+    display: grid; 
+    grid-template-rows: 1fr auto; 
+    min-height: 100vh;
+    max-width: 1400px;
+    margin: auto;
+    width: 100%; 
+} 
+
+
+img{
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1 /1;
+    display: auto;
+    margin: 0 auto;
+}
+
+.titulo{
+    text-align: center;
+    background-color: #262424;
+    color: #EEE5DA;
+    padding: 2rem 1rem;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+#marca img{
+    width: 100%;
+    height: auto;
+    object-fit: scale-down;
+}
+
+
+#marca{
+    margin: 150px auto 100px;
+    max-width: 600px;
+}
+
+
+
+
+
+.carousel-container {
+  max-width: 1000px; /* Máximo ancho deseado */
+  margin: 0 auto;   /* Centrar horizontalmente */
+  max-height: 1000px; /* Limita la altura para que no sea muy grande */
+  overflow: hidden;  /* Oculta lo que sobresalga */
+}
+
+/* Asegura que las imágenes escalen bien dentro del contenedor */
+.carousel-container img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 576px) {
+  .carousel-container {
+    max-width: 100%;    /* Ocupa todo el ancho disponible */
+    max-height: 250px;  /* Altura menor para móviles */
+    padding: 0 1rem;    /* Un poco de padding lateral */
+  }
+}
+
+
+
+#descripcion{
+    color:#c1c1c1;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    border-color: #262424;
+
+}
+
+#auto{
+    margin-bottom: 60px;
+}
+
+.card{
+    border-color: #262424;
+    margin-bottom: 2rem;
+    width: 100%;
+}
+
+
+#formulario{
+    max-width: 350px;
+    border-radius: 8px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    display: block;
+}
+
+#formulario h2{
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #EEE5DA;
+}
+
+
+#accesorios{
+    justify-content: center;
+}
+
+#resultado{
+    background-color: #018070;
+    color: white;
+    padding: 1rem;
+    border-radius: 6px;
+    max-width: 350px;
+    margin: 1rem auto;
+    text-align: center;
+}
+
+#resultado h2{
+    text-decoration: underline;
+    margin-bottom: 0.5rem;
+}
+
+
+#calcularCompraBtn{
+    background-color: #018070;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;
+    margin: 1rem auto 0;
+    font-size: 1rem;
+}
+
+#calcularCompraBtn:hover {
+  background-color: #026655;
+}
+
+footer{
+    background-color: #262424;
+    text-align: center;
+    color: #EEE5DA;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+.redes-sociales img{
+    width: 30px;
+    margin: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.redes-sociales img:hover {
+  transform: scale(1.1);
+}
+
+
+/* Media Queries para dispositivos móviles y tablets */
+@media (max-width: 992px) {
+  .titulo {
+    font-size: 2rem;
+    padding: 1.5rem 1rem;
+  }
+
+  #marca {
+    margin-top: 80px;
+    margin-bottom: 60px;
+    max-width: 90%;
+  }
+
+  #descripcion {
+    font-size: 1rem;
+    padding: 0 0.5rem;
+  }
+
+  #formulario {
+    max-width: 90%;
+    padding: 1rem;
+  }
+
+  #resultado {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 576px) {
+  nav a {
+    display: block;
+    margin: 8px 0;
+    font-size: 1.1rem;
+  }
+
+  #accesorios {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100% !important;
+    margin-bottom: 1.5rem;
+  }
+
+  body {
+    padding: 0 0.5rem;
+  }
+
+  .titulo {
+    font-size: 1.5rem;
+    padding: 1rem 0.5rem;
+  }
+
+  #descripcion {
+    font-size: 0.95rem;
+    padding: 0 0.5rem;
+  }
+
+  #formulario {
+    max-width: 100%;
+    padding: 1rem 0.5rem;
+  }
+
+  #calcularCompraBtn {
+    width: 100%;
+  }
+}
